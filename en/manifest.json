@@ -1,0 +1,95 @@
+{
+  "setName": "ME04",
+  "setID": "me04",
+  "setReleaseDate": "2023-03-31",
+  "cards": [
+    {
+      "cardID": "087",
+      "cardName": "Chespin",
+      "pokemonName_en": "Chespin",
+      "rarity": "IR",
+      "pokedexNumber": 650,
+      "cardIllustrator": "Atsushi Furusawa"
+    },
+    {
+      "cardID": "088",
+      "cardName": "Froakie",
+      "pokemonName_en": "Froakie",
+      "rarity": "IR",
+      "pokedexNumber": 656,
+      "cardIllustrator": "Susumu Maeya"
+    },
+    {
+      "cardID": "089",
+      "cardName": "Frogadier",
+      "pokemonName_en": "Frogadier",
+      "rarity": "IR",
+      "pokedexNumber": 657,
+      "cardIllustrator": "Susumu Maeya"
+    },
+    {
+      "cardID": "090",
+      "cardName": "Ampharos",
+      "pokemonName_en": "Ampharos",
+      "rarity": "IR",
+      "pokedexNumber": 181,
+      "cardIllustrator": "saino misaki"
+    },
+    {
+      "cardID": "091",
+      "cardName": "Xerneas",
+      "pokemonName_en": "Xerneas",
+      "rarity": "IR",
+      "pokedexNumber": 716,
+      "cardIllustrator": "YASHIRO Nanaco"
+    },
+    {
+      "cardID": "092",
+      "cardName": "Claydol",
+      "pokemonName_en": "Claydol",
+      "rarity": "IR",
+      "pokedexNumber": 344,
+      "cardIllustrator": "matazo"
+    },
+    {
+      "cardID": "093",
+      "cardName": "Crobat",
+      "pokemonName_en": "Crobat",
+      "rarity": "IR",
+      "pokedexNumber": 169,
+      "cardIllustrator": "Kazuhisa Uragami"
+    },
+    {
+      "cardID": "094",
+      "cardName": "Metang",
+      "pokemonName_en": "Metang",
+      "rarity": "IR",
+      "pokedexNumber": 375,
+      "cardIllustrator": "Kurata So"
+    },
+    {
+      "cardID": "095",
+      "cardName": "Sliggoo",
+      "pokemonName_en": "Sliggoo",
+      "rarity": "IR",
+      "pokedexNumber": 705,
+      "cardIllustrator": "aspara"
+    },
+    {
+      "cardID": "096",
+      "cardName": "Tauros",
+      "pokemonName_en": "Tauros",
+      "rarity": "IR",
+      "pokedexNumber": 128,
+      "cardIllustrator": "Tsuyoshi Nagano"
+    },
+    {
+      "cardID": "097",
+      "cardName": "Watchog",
+      "pokemonName_en": "Watchog",
+      "rarity": "IR",
+      "pokedexNumber": 505,
+      "cardIllustrator": "MARINA Chikazawa"
+    }
+  ]
+}
